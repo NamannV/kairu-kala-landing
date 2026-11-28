@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+  <!-- SEO & Brand Metadata -->
+  <title>Kairu Kala - Architecture Studio | Spaces with meaning.</title>
+  <meta name="description"
+    content="Kairu Kala is a contemporary architecture studio crafting spaces with meaning. Explore our architectural portfolio preview while our full studio website takes shape." />
+  <meta name="author" content="Kairu Kala" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kairukala.com/" />
+  <meta property="og:title" content="Kairu Kala - Architecture Studio" />
+  <meta property="og:description"
+    content="Spaces with meaning. A preview of our world while we prepare what comes next." />
+  <meta property="og:image" content="https://www.kairukala.com/assets/images/og-social-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kairu Kala - Architecture Studio" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kairu Kala - Architecture Studio" />
+  <meta name="twitter:description"
+    content="Spaces with meaning. A preview of our world while we prepare what comes next." />
+  <meta name="twitter:image" content="https://www.kairukala.com/assets/images/og-social-share.jpg" />
+
+  <!-- Favicon using Studio Logo Mark -->
+  <link rel="icon" type="image/png" href="assets/images/logo-elephant.png" />
+  <link rel="apple-touch-icon" href="assets/images/logo-elephant.png" />
+
+  <!-- Google Fonts: Cinzel, Syne, Outfit, Nunito, and Cormorant Garamond -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Nunito:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Studio Stylesheet (Pure Vanilla CSS) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="single-page-body allow-motion brand-intro-running">
+
+  <!-- ======================================================================
+       Ambient Backdrop - Dynamic Blurred Reflection of Active Project
+       ====================================================================== -->
+  <div class="ambient-backdrop-wrapper" aria-hidden="true">
+    <img src="assets/images/tropical-villa.jpg" alt="" class="ambient-backdrop-image" />
+  </div>
+
+  <!-- Main Viewport Container (Strictly 100vh - No Scroll) -->
+  <div class="page-viewport-wrapper">
+
+    <!-- ====================================================================
+         Main Feature: 3D Perspective Project Carousel (Hero Showcase)
+         ==================================================================== -->
+    <main class="carousel-section" id="featured-work" aria-label="Selected Projects Carousel">
+
+      <!-- Studio Brand Masthead: Header Brand Lockup -->
+      <header class="studio-brand-container" id="studio-brand" role="banner">
+        <a href="#featured-work" class="studio-brand-link" id="studio-brand-link"
+          aria-label="Kairu Kala - Architecture Studio">
+          <div class="studio-brand-logo-frame" id="studio-logo-frame">
+            <img src="assets/images/logo-elephant.png" alt="Kairu Kala Logo" class="studio-brand-logo-image" width="130"
+              height="108" />
+          </div>
+          <div class="studio-brand-text-block" id="studio-text-block">
+            <h1 class="studio-title" id="studio-title">KAIRU KALA</h1>
+          </div>
+        </a>
+      </header>
+
+      <!-- 3D Perspective Stage -->
+      <div class="carousel-stage" id="carousel-stage" tabindex="0"
+        aria-label="3D Project Carousel. Drag or use arrow keys to navigate.">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Semantic Fallback Cards (Dynamic management in js/main.js) -->
+          <article class="carousel-card is-active" data-index="0" role="group" aria-roledescription="slide"
+            aria-label="01 of 06: Sapna Home">
+            <div class="card-media-wrapper">
+              <img src="assets/images/tropical-villa.jpg" alt="Sapna Home" class="card-image" loading="eager" />
+              <div class="card-overlay">
+                <h3 class="card-title">Sapna Home</h3>
+              </div>
+            </div>
+          </article>
+
+          <article class="carousel-card is-next-1" data-index="1" role="group" aria-roledescription="slide"
+            aria-label="02 of 06: Surathkal Home">
+            <div class="card-media-wrapper">
+              <img src="assets/images/surathkal-home.jpg" alt="Surathkal Home" class="card-image" loading="lazy" />
+              <div class="card-overlay">
+                <h3 class="card-title">Surathkal Home</h3>
+              </div>
+            </div>
+          </article>
+
+          <article class="carousel-card is-prev-1" data-index="5" role="group" aria-roledescription="slide"
+            aria-label="06 of 06: Ashirvadh Home">
+            <div class="card-media-wrapper">
+              <img src="assets/images/ashirvadh-home.jpg" alt="Ashirvadh Home" class="card-image" loading="lazy" />
+              <div class="card-overlay">
+                <h3 class="card-title">Ashirvadh Home</h3>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Carousel Navigation & Indicators -->
+      <div class="carousel-controls" aria-label="Carousel navigation controls">
+        <!-- Pagination Bar Indicators -->
+        <div class="carousel-pagination" role="tablist" aria-label="Select project slide">
+          <!-- Populated by js/main.js -->
+        </div>
+      </div>
+
+    </main>
+
+    <!-- ====================================================================
+         Bottom Dock: Coming Soon Note & Studio Details (Single-Screen)
+         ==================================================================== -->
+    <footer class="single-page-footer" role="contentinfo">
+      <div class="footer-dock-inner">
+
+        <!-- Left: Frameless Coming Soon Note with Pulsing Indicator -->
+        <div class="footer-col footer-status">
+          <div class="coming-soon-group" role="status"
+            aria-label="Coming Soon: Studio archive and philosophy in progress">
+            <div class="status-beacon-wrap">
+              <span class="status-beacon-ring" aria-hidden="true"></span>
+              <span class="status-beacon-dot" aria-hidden="true"></span>
+            </div>
+            <div class="coming-soon-content">
+              <span class="coming-soon-badge">COMING SOON</span>
+              <span class="coming-soon-text">Full Studio Archive in Progress</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center: Prominent Contact Hub (Frameless) -->
+        <div class="footer-col footer-contact">
+          <div class="contact-hub">
+            <span class="contact-hub-label">INQUIRIES & APPOINTMENTS</span>
+            <a href="mailto:projects@kairukala.com" class="footer-email-link" aria-label="Contact Kairu Kala via email">
+              <span class="email-text">projects@kairukala.com</span>
+              <svg class="email-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <path d="M4 12L12 4M12 4H6M12 4V10" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Studio Details & Copyright -->
+        <div class="footer-col footer-copy">
+          <div class="studio-meta">
+            <span class="studio-city">Mangaluru, India</span>
+            <span class="studio-rights">&copy; <span id="current-year">2026</span> Kairu Kala</span>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Pure Vanilla JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>

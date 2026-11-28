@@ -1,0 +1,8 @@
+
+# Private files and user submissions
+private/
+
+.env
+*.pem
+*.key
+

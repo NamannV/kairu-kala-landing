@@ -1,0 +1,1139 @@
+@font-face {
+  font-family: 'Melodrama';
+  src: url('../assets/fonts/melodrama/Melodrama-Variable.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Variable.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Variable.ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama';
+  src: url('../assets/fonts/melodrama/Melodrama-Bold.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Bold.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama';
+  src: url('../assets/fonts/melodrama/Melodrama-Semibold.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Semibold.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama';
+  src: url('../assets/fonts/melodrama/Melodrama-Medium.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Medium.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama';
+  src: url('../assets/fonts/melodrama/Melodrama-Regular.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Regular.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Also alias 'Melodrama_complete' for direct reference */
+@font-face {
+  font-family: 'Melodrama_complete';
+  src: url('../assets/fonts/melodrama/Melodrama-Variable.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Variable.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Variable.ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama_complete';
+  src: url('../assets/fonts/melodrama/Melodrama-Bold.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Bold.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama_complete';
+  src: url('../assets/fonts/melodrama/Melodrama-Semibold.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Semibold.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama_complete';
+  src: url('../assets/fonts/melodrama/Melodrama-Medium.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Medium.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Melodrama_complete';
+  src: url('../assets/fonts/melodrama/Melodrama-Regular.woff2') format('woff2'),
+    url('../assets/fonts/melodrama/Melodrama-Regular.woff') format('woff'),
+    url('../assets/fonts/melodrama/Melodrama-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Typography: Nunito Local @font-face Definitions --- */
+@font-face {
+  font-family: 'Nunito';
+  src: url('../assets/fonts/Nunito-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('../assets/fonts/Nunito-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('../assets/fonts/Nunito-Variable.ttf') format('truetype-variations');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- CSS Reset & Custom Properties --- */
+:root {
+  /* Brand Color Palette */
+  --color-cream: #F5E8C8;
+  --color-cream-light: #FAF2DE;
+  --color-cream-soft: rgba(245, 232, 200, 0.9);
+  --color-cream-muted: rgba(245, 232, 200, 0.68);
+  --color-cream-dim: rgba(245, 232, 200, 0.35);
+
+  --color-burgundy: #451715;
+  --color-burgundy-deep: #2F0E0D;
+  --color-burgundy-darkest: #1F0706;
+
+  /* Surface & Border Colors (Warm Cream on Deep Burgundy Pattern) */
+  --border-subtle: rgba(245, 232, 200, 0.16);
+  --border-medium: rgba(245, 232, 200, 0.28);
+  --border-strong: rgba(245, 232, 200, 0.55);
+
+  --card-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.75);
+  --card-shadow-active: 0 28px 65px -10px rgba(0, 0, 0, 0.85);
+
+  /* Typography */
+  --font-display: "Melodrama_complete", "Melodrama", "Cinzel", "Syne", serif;
+  --font-serif: "Melodrama_complete", "Melodrama", "Cinzel", "Cormorant Garamond", serif;
+  --font-sans: "Nunito", "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-cinematic: 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --max-width: 1440px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-burgundy-deep);
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Single-page viewport container (Strictly NO Scroll) */
+body.single-page-body {
+  font-family: var(--font-sans);
+  background-color: #381211;
+  /* Brand Pattern Seamless Background with Soft Vignette Overlay */
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(69, 23, 21, 0.45) 0%, rgba(26, 6, 5, 0.88) 100%),
+    url('../assets/images/brand-pattern.png');
+  background-repeat: repeat;
+  background-size: cover, 320px 320px;
+  background-attachment: fixed;
+  color: var(--color-cream);
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow: hidden;
+  position: relative;
+  line-height: 1.45;
+}
+
+/* Ambient Project Backdrop (Smooth Blurred Glow) */
+.ambient-backdrop-wrapper {
+  position: fixed;
+  inset: -10%;
+  width: 120%;
+  height: 120%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.12;
+  filter: blur(75px) saturate(1.2);
+  transition: opacity 1s ease;
+}
+
+.ambient-backdrop-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.1);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity;
+}
+
+/* --- Viewport Layout Wrapper --- */
+.page-viewport-wrapper {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(0.75rem, 1.8vh, 1.6rem) clamp(1rem, 3vw, 2.5rem);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+/* Accessibility Utility: Screen Reader Only */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ==========================================================================
+   Hero Brand Sequence (Seamless Same-Page Center-to-Header Choreography)
+   ========================================================================== */
+
+/* The brand container at resting state (header) */
+.studio-brand-container {
+  flex-shrink: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: clamp(-0.6rem, -1.6vh, -1.2rem);
+  margin-bottom: clamp(0.9rem, 2vh, 1.6rem);
+  z-index: 50;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition: opacity var(--transition-smooth);
+}
+
+.studio-brand-link {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.9rem, 1.8vw, 1.6rem);
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+  transition: transform var(--transition-smooth);
+}
+
+.studio-brand-link:hover,
+.studio-brand-link:focus-visible {
+  transform: translateY(-2px);
+}
+
+.studio-brand-logo-frame {
+  width: clamp(74px, 9.5vh, 105px);
+  height: auto;
+  aspect-ratio: 4801 / 4001;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate3d(0, 0, 0);
+  transition: transform var(--transition-smooth), filter var(--transition-smooth);
+}
+
+.studio-brand-logo-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.75));
+  transition: filter var(--transition-smooth), transform var(--transition-smooth);
+}
+
+.studio-brand-link:hover .studio-brand-logo-image,
+.studio-brand-link:focus-visible .studio-brand-logo-image {
+  filter: drop-shadow(0 8px 24px rgba(212, 175, 55, 0.4)) drop-shadow(0 3px 10px rgba(0, 0, 0, 0.8));
+  transform: scale(1.03);
+}
+
+.studio-brand-text-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  transform: translate3d(0, 0, 0);
+}
+
+.studio-title {
+  font-family: 'Melodrama_complete', 'Melodrama', var(--font-display);
+  font-size: clamp(2.4rem, 4.8vh, 3.5rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  white-space: nowrap;
+  display: inline-block;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  transition: color var(--transition-smooth), text-shadow var(--transition-smooth);
+}
+
+.studio-brand-link:hover .studio-title,
+.studio-brand-link:focus-visible .studio-title {
+  color: var(--color-cream-light);
+  text-shadow: 0 6px 26px rgba(212, 175, 55, 0.4), 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+/* ==========================================================================
+   Hero Brand Choreography: Center to Header Transition States
+   ========================================================================== */
+
+/* 1. In Center Initial State */
+body.brand-intro-running .studio-brand-container {
+  transform: translate3d(0, var(--intro-center-y, calc(50vh - 60px)), 0) scale(var(--intro-scale, 1.14));
+  transform-origin: center center;
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* Emblem is initially in center (shifted horizontally by --emblem-shift-x) */
+body.brand-intro-running #studio-logo-frame {
+  transform: translate3d(var(--emblem-shift-x, clamp(90px, 9vw, 140px)), 0, 0) scale(0.92);
+  opacity: 0;
+  filter: blur(8px) drop-shadow(0 4px 14px rgba(0, 0, 0, 0.5));
+  will-change: transform, opacity, filter;
+}
+
+/* Emblem blooms in the center */
+body.brand-intro-running.stage-emblem-in #studio-logo-frame {
+  opacity: 1;
+  transform: translate3d(var(--emblem-shift-x, clamp(90px, 9vw, 140px)), 0, 0) scale(1);
+  filter: blur(0px) drop-shadow(0 12px 32px rgba(0, 0, 0, 0.85));
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Text is initially hidden while emblem appears */
+body.brand-intro-running #studio-text-block {
+  opacity: 0;
+  transform: translate3d(-24px, 0, 0);
+  filter: blur(6px);
+  will-change: transform, opacity, filter;
+}
+
+/* 2. Emblem Glides Left & Text Reveals Beside It in the Center */
+body.brand-intro-running.stage-lockup-reveal #studio-logo-frame {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: blur(0px) drop-shadow(0 10px 28px rgba(0, 0, 0, 0.8));
+  transition: opacity 0.5s ease,
+    transform 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.brand-intro-running.stage-lockup-reveal #studio-text-block {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  filter: blur(0px);
+  transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 3. Glide from Center of Page to Top */
+body.brand-intro-running.stage-glide-top .studio-brand-container {
+  transform: translate3d(0, 0, 0) scale(1);
+  transition: transform 1.3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+body.brand-intro-running.stage-glide-top #studio-logo-frame,
+body.brand-intro-running.stage-glide-top #studio-text-block {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: none;
+}
+
+/* While intro is in center: keep carousel & footer softly out of the way */
+body.brand-intro-running .carousel-stage {
+  opacity: 0;
+  transform: translate3d(0, 36px, 0) scale(0.96);
+  pointer-events: none;
+  animation: none !important;
+}
+
+body.brand-intro-running .carousel-controls,
+body.brand-intro-running .single-page-footer {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  pointer-events: none;
+  animation: none !important;
+}
+
+/* 4. Showcase & Dock Reveal into Center and Bottom */
+body.brand-intro-running.stage-showcase-in .carousel-stage {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+  transition: opacity 1.15s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.brand-intro-running.stage-showcase-in .carousel-controls,
+body.brand-intro-running.stage-showcase-in .single-page-footer {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  pointer-events: auto;
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s,
+    transform 1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
+}
+
+/* Settled State: Pure clean resting presentation */
+body.brand-intro-settled .studio-brand-container,
+body.brand-intro-settled #studio-logo-frame,
+body.brand-intro-settled #studio-text-block {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+  filter: none;
+  will-change: auto;
+}
+
+body.brand-intro-settled .carousel-stage {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  pointer-events: auto;
+  animation: none !important;
+}
+
+body.brand-intro-settled .carousel-controls,
+body.brand-intro-settled .single-page-footer {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  pointer-events: auto;
+  animation: none !important;
+}
+
+/* --- 3D Project Carousel Section (Perfectly Centered on the Page) --- */
+.carousel-section {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* Exactly in the centre of the page */
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  padding-top: 0;
+}
+
+.carousel-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(380px, 60vh, 640px);
+  perspective: 1300px;
+  perspective-origin: 50% 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: transform, opacity;
+}
+
+.carousel-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Individual Project Card (Proportioned for Centered Viewport Presentation) */
+.carousel-card {
+  position: absolute;
+  width: clamp(270px, 31vw, 460px);
+  height: clamp(380px, 58vh, 620px);
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--color-burgundy-darkest);
+  border: none;
+  outline: none;
+  box-shadow: var(--card-shadow);
+  transform-origin: center center;
+  transition:
+    transform var(--transition-cinematic),
+    opacity var(--transition-cinematic),
+    filter var(--transition-cinematic),
+    box-shadow var(--transition-cinematic);
+  will-change: transform, opacity, filter;
+  cursor: pointer;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-media-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  background-color: #1a0605;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border: none;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+/* --- Project Title Hover Overlay (Bigger & Bolder Text) --- */
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: clamp(1.2rem, 2.5vh, 2.2rem) 1.5rem;
+  background: linear-gradient(180deg,
+      transparent 22%,
+      rgba(26, 6, 5, 0.72) 65%,
+      rgba(26, 6, 5, 0.96) 100%);
+  z-index: 6;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+  text-align: center;
+}
+
+.card-title {
+  font-family: var(--font-sans);
+  /* Reverted to previous font: Nunito */
+  font-size: clamp(1.5rem, 2.8vh, 2.0rem);
+  font-weight: 300;
+  line-height: 1.25;
+  letter-spacing: 0.08em;
+  color: var(--color-cream);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+}
+
+/* Hover effect on project card */
+.carousel-card:hover .card-image {
+  transform: scale(1.05);
+}
+
+.carousel-card:hover .card-overlay,
+.carousel-card.is-active:hover .card-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile / Touch display for active card */
+@media (hover: none) {
+  .carousel-card.is-active .card-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- 3D Positioning States --- */
+.carousel-card.is-active {
+  z-index: 10;
+  transform: translate3d(0, 0, 0) rotateY(0deg) scale(1);
+  opacity: 1;
+  filter: brightness(1);
+  box-shadow: var(--card-shadow-active);
+  cursor: default;
+}
+
+.carousel-card.is-prev-1 {
+  z-index: 6;
+  transform: translate3d(-64%, 0, -80px) rotateY(24deg) scale(0.85);
+  opacity: 0.88;
+  filter: brightness(0.65);
+}
+
+.carousel-card.is-next-1 {
+  z-index: 6;
+  transform: translate3d(64%, 0, -80px) rotateY(-24deg) scale(0.85);
+  opacity: 0.88;
+  filter: brightness(0.65);
+}
+
+.carousel-card.is-prev-2 {
+  z-index: 3;
+  transform: translate3d(-116%, 0, -170px) rotateY(36deg) scale(0.72);
+  opacity: 0.5;
+  filter: brightness(0.42);
+}
+
+.carousel-card.is-next-2 {
+  z-index: 3;
+  transform: translate3d(116%, 0, -170px) rotateY(-36deg) scale(0.72);
+  opacity: 0.5;
+  filter: brightness(0.42);
+}
+
+.carousel-card.is-hidden {
+  z-index: 1;
+  transform: translate3d(0, 0, -280px) scale(0.5);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carousel-card.is-prev-1:hover,
+.carousel-card.is-next-1:hover {
+  filter: brightness(0.85);
+}
+
+/* --- Carousel Controls (Pagination Indicators) --- */
+.carousel-controls {
+  flex-shrink: 0;
+  margin-top: clamp(0.35rem, 1vh, 0.9rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.carousel-pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.pagination-dot {
+  width: 28px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: var(--border-subtle);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all var(--transition-smooth);
+}
+
+.pagination-dot:hover {
+  background-color: var(--border-strong);
+}
+
+.pagination-dot.is-active {
+  width: 48px;
+  background-color: var(--color-cream);
+}
+
+/* --- Bottom Dock / Single-Screen Editorial Footer (Frameless) --- */
+.single-page-footer {
+  flex-shrink: 0;
+  width: 100%;
+  padding-top: clamp(0.45rem, 1.1vh, 0.85rem);
+  padding-bottom: clamp(0.2rem, 0.5vh, 0.4rem);
+  border-top: 1px solid var(--border-subtle);
+  background: transparent;
+}
+
+.footer-dock-inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 clamp(0.5rem, 1.5vw, 1.5rem);
+  gap: 1rem;
+}
+
+.footer-col {
+  display: flex;
+  align-items: center;
+}
+
+.footer-col.footer-status {
+  justify-self: start;
+}
+
+.footer-col.footer-contact {
+  justify-self: center;
+  text-align: center;
+}
+
+.footer-col.footer-copy {
+  justify-self: end;
+  text-align: right;
+}
+
+/* Frameless Coming Soon Group - Pure Clean Typography with Subtle Pulsing Beacon */
+.coming-soon-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: opacity var(--transition-smooth);
+}
+
+/* Pulsing Radar Beacon */
+.status-beacon-wrap {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.status-beacon-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-cream);
+  box-shadow: 0 0 10px rgba(245, 232, 200, 0.95);
+}
+
+.status-beacon-ring {
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-cream);
+  animation: beaconPulse 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes beaconPulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+
+  65% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.coming-soon-content {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.coming-soon-badge {
+  font-size: clamp(0.7rem, 1vh, 0.78rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.coming-soon-divider {
+  color: var(--color-cream-dim);
+  font-size: 0.75rem;
+}
+
+.coming-soon-text {
+  font-size: clamp(0.8rem, 1.15vh, 0.9rem);
+  font-weight: 350;
+  letter-spacing: 0.02em;
+  color: var(--color-cream-soft);
+}
+
+/* Contact Hub: Prominent, Centered, Frameless & Inviting */
+.contact-hub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.18rem;
+}
+
+.contact-hub-label {
+  font-size: clamp(0.62rem, 0.9vh, 0.7rem);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-cream-muted);
+}
+
+.footer-email-link {
+  font-size: clamp(1.06rem, 1.55vh, 1.3rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--color-cream);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-bottom: 2px;
+  background: transparent;
+  border: none;
+  transition: all var(--transition-fast);
+}
+
+.footer-email-link:hover {
+  color: #FFFFFF;
+  border-bottom-color: var(--color-cream);
+  transform: translateY(-1px);
+}
+
+.email-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--color-cream);
+  transition: transform var(--transition-fast);
+}
+
+.footer-email-link:hover .email-icon {
+  transform: translate(2px, -2px);
+}
+
+/* Studio Meta / Copyright */
+.studio-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: clamp(0.7rem, 1vh, 0.78rem);
+  color: var(--color-cream-dim);
+}
+
+.studio-city {
+  letter-spacing: 0.06em;
+  color: var(--color-cream-muted);
+}
+
+.studio-rights {
+  letter-spacing: 0.04em;
+}
+
+/* --- Responsive Adjustments for Single Viewport --- */
+@media (max-width: 900px) {
+  .studio-brand-link {
+    gap: clamp(0.75rem, 1.8vw, 1.4rem);
+  }
+
+  .studio-brand-logo-frame {
+    width: clamp(62px, 8.5vh, 88px);
+  }
+
+  .studio-title {
+    font-size: clamp(2rem, 4.2vh, 2.9rem);
+  }
+
+  .studio-subtitle {
+    font-size: 0.5rem;
+    letter-spacing: 0.24em;
+  }
+
+
+
+  .carousel-stage {
+    height: clamp(360px, 58vh, 540px);
+  }
+
+  .carousel-card {
+    width: clamp(240px, 36vw, 350px);
+    height: clamp(360px, 56vh, 520px);
+  }
+
+  .footer-dock-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 0.25rem;
+  }
+
+  .footer-col.footer-status,
+  .footer-col.footer-contact,
+  .footer-col.footer-copy {
+    justify-self: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-viewport-wrapper {
+    padding: 0.45rem 0.65rem;
+  }
+
+  .studio-brand-container {
+    margin-top: clamp(-0.4rem, -1.2vh, -0.8rem);
+    margin-bottom: clamp(0.5rem, 1.4vh, 1rem);
+  }
+
+  .studio-brand-link {
+    gap: clamp(0.6rem, 2.5vw, 1rem);
+  }
+
+  .studio-brand-logo-frame {
+    width: clamp(48px, 7vh, 66px);
+  }
+
+  .studio-title {
+    font-size: clamp(1.65rem, 3.6vh, 2.2rem);
+    letter-spacing: 0.06em;
+  }
+
+  .studio-subtitle {
+    font-size: 0.46rem;
+    letter-spacing: 0.2em;
+  }
+
+  /* Reveal Curtain Mobile Adjustments */
+  .reveal-lockup {
+    gap: clamp(0.75rem, 3vw, 1.25rem);
+  }
+
+  .reveal-emblem-wrapper {
+    width: clamp(48px, 14vw, 70px);
+  }
+
+  .reveal-title {
+    font-size: clamp(1.4rem, 6vw, 2.1rem);
+    letter-spacing: 0.05em;
+  }
+
+  .reveal-subtitle {
+    font-size: 0.48rem;
+    letter-spacing: 0.2em;
+  }
+
+  .card-title {
+    font-size: clamp(1.15rem, 2.3vh, 1.55rem);
+    font-weight: 300;
+  }
+
+  .carousel-stage {
+    height: clamp(310px, 54vh, 440px);
+    perspective: 850px;
+  }
+
+  .carousel-card {
+    width: clamp(220px, 70vw, 290px);
+    height: clamp(310px, 52vh, 420px);
+  }
+
+  .carousel-card.is-prev-1 {
+    transform: translate3d(-64%, 0, -60px) rotateY(18deg) scale(0.86);
+  }
+
+  .carousel-card.is-next-1 {
+    transform: translate3d(64%, 0, -60px) rotateY(-18deg) scale(0.86);
+  }
+
+  .carousel-card.is-prev-2,
+  .carousel-card.is-next-2 {
+    opacity: 0.2;
+    pointer-events: none;
+  }
+
+  .coming-soon-content {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-email-link {
+    font-size: 0.95rem;
+  }
+
+  .studio-meta {
+    font-size: 0.68rem;
+  }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  body:not(.allow-motion) .brand-reveal-curtain {
+    display: none !important;
+  }
+
+  body:not(.allow-motion) .carousel-stage,
+  body:not(.allow-motion) .carousel-controls {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
+
+/* ==========================================================================
+   Subtle Landing Page Navigation to Full Studio Site
+   (Preserves 100vh lock, animations, and zero layout interference)
+   ========================================================================== */
+.landing-subtle-nav {
+  position: absolute;
+  top: clamp(1rem, 2.5vh, 2rem);
+  right: clamp(1.2rem, 3.5vw, 3rem);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 2.8vw, 2.8rem);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.brand-intro-running.stage-showcase-in .landing-subtle-nav,
+body.brand-intro-settled .landing-subtle-nav {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.landing-nav-link {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cream-muted);
+  text-decoration: none;
+  position: relative;
+  padding: 6px 0;
+  transition: color var(--transition-fast);
+}
+
+.landing-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--color-cream);
+  transition: width var(--transition-fast);
+}
+
+.landing-nav-link:hover {
+  color: var(--color-cream-light);
+}
+
+.landing-nav-link:hover::after {
+  width: 100%;
+}
+
+.landing-nav-sep {
+  opacity: 0.35;
+  color: var(--color-cream);
+}
+
+.landing-enter-studio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  text-decoration: none;
+  margin-top: 2px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.landing-enter-studio-btn:hover {
+  color: #FFF;
+  transform: translateX(2px);
+}
+
+@media (max-width: 768px) {
+  .landing-subtle-nav {
+    top: clamp(0.75rem, 1.8vh, 1.25rem);
+    right: 1.25rem;
+    gap: 1.1rem;
+  }
+
+  .landing-nav-link {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    padding: 4px 0;
+  }
+}
