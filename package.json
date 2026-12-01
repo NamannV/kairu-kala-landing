@@ -2,10 +2,11 @@
   "name": "kairu-kala-landing",
   "version": "1.0.0",
   "private": true,
-  "description": "Kairu Kala Architecture Studio landing page and unlisted company profile",
+  "description": "Kairu Kala Architecture Studio landing page and unlisted work profile",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "node scripts/build-vercel.js"
   },
   "engines": {
     "node": ">=18.0.0"

@@ -1,0 +1,6 @@
+private/
+backup/
+dist/
+.env
+*.pem
+*.key

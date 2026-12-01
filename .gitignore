@@ -1,8 +1,10 @@
-
 # Private files and user submissions
 private/
+backup/
+dist/
+.vercel
+workprofile/config.js
 
 .env
 *.pem
 *.key
-
