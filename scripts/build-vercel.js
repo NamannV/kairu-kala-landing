@@ -62,6 +62,7 @@ const PUBLIC_ITEMS = [
   path.join('workprofile', 'style.css'),
   path.join('workprofile', 'script.js'),
   path.join('workprofile', 'config.js'),
+  path.join('links', 'index.html'),
 ];
 
 for (const rel of PUBLIC_ITEMS) {

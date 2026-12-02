@@ -12,11 +12,32 @@
     {
       "source": "/workprofile/",
       "destination": "/workprofile/index.html"
+    },
+    {
+      "source": "/links",
+      "destination": "/links/index.html"
+    },
+    {
+      "source": "/links/",
+      "destination": "/links/index.html"
     }
   ],
   "headers": [
     {
       "source": "/workprofile(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/links(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
